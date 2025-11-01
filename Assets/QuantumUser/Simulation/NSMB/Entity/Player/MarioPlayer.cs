@@ -287,6 +287,10 @@ namespace Quantum {
                     1 => 2,
                     _ => starDirection
                 };
+                //if DropStarsOnDeath is deactivated, drop only 1 star
+                if (!f.Global->Rules.DropStarsOnDeath) {
+                    GamemodeData.StarChasers->Stars = 1;
+                    }
             }
 
             int droppedStars = 0;
